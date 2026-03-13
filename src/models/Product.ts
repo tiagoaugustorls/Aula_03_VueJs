@@ -1,11 +1,10 @@
-import { IProduct } from "../interface/Product";
-import { ICategory } from "../interface/Category";
+import { Category } from "./Category";
 
-export class Product implements IProduct {
+export class Product {
   constructor(
     public id: number,
     public name: string,
     public price: number,
-    public category: ICategory
+    public category: Category
   ) {}
 }

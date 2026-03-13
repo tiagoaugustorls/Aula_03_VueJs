@@ -1,8 +1,6 @@
-import { ICategory } from "../interface/Category";
-
-export class Category implements ICategory {
+export class Category {
   constructor(
     public id: number,
-    public name: string
+    public title: string
   ) {}
 }
